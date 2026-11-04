@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="id">
 <head>
@@ -5,49 +6,194 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dosen • FH 01</title>
 <link rel="stylesheet" href="style.css">
+
+<style>
+/* DAFTAR DOSEN */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.info {
+    min-width: 0;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.info h3 {
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.info p {
+    line-height: 1.7;
+    overflow-wrap: break-word;
+}
+
+.avatar {
+    width: 100%;
+    height: 230px;
+    overflow: hidden;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+@media (max-width: 600px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .avatar {
+        height: 250px;
+    }
+}
+</style>
 </head>
+
 <body>
+
 <header class="top">
-<div class="brand">
-<div class="logo"><img src="assets/logo.jpg" alt="Logo FH 01"></div>
-<div>
-<b>FH 01</b>
-<small>ANGKATAN 2026</small>
-</div>
-</div>
-<nav>
-<a href="index.html">Dashboard</a>
-<a href="jadwal.html">Jadwal</a>
-<a class="active" href="dosen.html">Dosen</a>
-<a href="tugas.html">Tugas</a>
-<a href="pengumuman.html">Info</a>
-<a href="struktur.html">Struktur</a>
-</nav>
+    <div class="brand">
+        <div class="logo">
+            <img src="assets/logo.jpg" alt="Logo FH 01">
+        </div>
+        <div>
+            <b>FH 01</b>
+            <small>ANGKATAN 2026</small>
+        </div>
+    </div>
+
+    <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="jadwal.html">Jadwal</a>
+        <a class="active" href="dosen.html">Dosen</a>
+        <a href="tugas.html">Tugas</a>
+        <a href="pengumuman.html">Info</a>
+        <a href="struktur.html">Struktur</a>
+    </nav>
 </header>
+
 <main class="page">
-<span class="eyebrow">PENGAJAR</span>
-<h1>Dosen Pengajar</h1>
-<div class="grid">
-<div class="info">
-<div class="avatar"><img src="assets/dosen.jpg" alt="Foto Dosen 1"></div>
-<h3>Prof.dr Frans reumi. S.H.,M.A.,M.H</h3>
-<p>Pengantar Ilmu Hukum,
-  
-Pengantar Hukum Indonesia.
-  
-Pancasila,
-  
-Kewarganegaraan,
-  
-Etnografi Papua</p>
-</div>
-<div class="info">
-<div class="avatar"><img src="assets/dosen2.jpg" alt="Foto Dosen 2"></div>
-<h3>Deppa Ringgi, S.H., M.H.</h3>
-<p>Ilmu Negara</p>
-</div>
-</div>
+
+    <span class="eyebrow">PENGAJAR</span>
+    <h1>Dosen Pengajar</h1>
+
+    <div class="grid">
+
+        <!-- DOSEN 1 -->
+        <div class="info">
+            <div class="avatar">
+                <img src="assets/dosen.jpg" alt="Foto Dr. Onesimus Sahuleka">
+            </div>
+
+            <h3>Dr. Onesimus Sahuleka, S.H., M.H.</h3>
+
+            <p>
+                <strong>Mata Kuliah:</strong><br>
+                Pancasila<br>
+                Pengantar Hukum Indonesia
+            </p>
+        </div>
+
+        <!-- DOSEN 2 -->
+        <div class="info">
+            <div class="avatar">
+                <img src="assets/dosen2.jpg" alt="Foto Dr. Decky Wospakrik">
+            </div>
+
+            <h3>Dr. Decky Wospakrik, S.H., M.H.</h3>
+
+            <p>
+                <strong>Mata Kuliah:</strong><br>
+                Ilmu Negara
+            </p>
+        </div>
+
+        <!-- DOSEN 3 -->
+        <div class="info">
+            <div class="avatar">
+                <img src="assets/dosen 3.jpg" alt="Foto Dr. Budiyanto">
+            </div>
+
+            <h3>Dr. Budiyanto, S.H., M.H.</h3>
+
+            <p>
+                <strong>Mata Kuliah:</strong><br>
+                Pengantar Ilmu Hukum
+            </p>
+        </div>
+
+        <!-- DOSEN 4 -->
+        <div class="info">
+            <div class="avatar">
+                <img src="assets/dosen 4.jpg" alt="Foto Normawati">
+            </div>
+
+            <h3>Normawati, S.Pd., M.Pd.</h3>
+
+            <p>
+                <strong>Mata Kuliah:</strong><br>
+                Bahasa Indonesia
+            </p>
+        </div>
+
+        <!-- DOSEN 5 -->
+        <div class="info">
+            <div class="avatar">
+                <img src="assets/dosen 5.jpg" alt="Foto Drs. Pieter Upessy">
+            </div>
+
+            <h3>Drs. Pieter Upessy, M.A.</h3>
+
+            <p>
+                <strong>Mata Kuliah:</strong><br>
+                Bahasa Inggris
+            </p>
+        </div>
+
+        <!-- DOSEN 6 -->
+        <div class="info">
+            <div class="avatar">
+                <img src="assets/dosen 6.jpg" alt="Foto Dr. Kadir Katjong">
+            </div>
+
+            <h3>Dr. Kadir Katjong, S.H., M.A.</h3>
+
+            <p>
+                <strong>Mata Kuliah:</strong><br>
+                Etnografi Papua
+            </p>
+        </div>
+
+        <!-- DOSEN 7 -->
+        <div class="info">
+            <div class="avatar">
+                <img src="assets/dosen 7.jpg" alt="Foto Sella Petrix Pelupessy">
+            </div>
+
+            <h3>Sella Petrix Pelupessy, S.H., M.H.</h3>
+
+            <p>
+                <strong>Mata Kuliah:</strong><br>
+                Kewarganegaraan
+            </p>
+        </div>
+
+    </div>
+
 </main>
-<footer>FH 01 ANGKATAN 2026</footer>
+
+<footer>
+    FH 01 ANGKATAN 2026
+</footer>
+
 </body>
 </html>
