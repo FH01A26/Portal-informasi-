@@ -718,23 +718,6 @@ document.querySelectorAll('a[href]').forEach(a => {
 })();
 
 
-// ===== OPENING CURTAIN ANIMATION =====
-(() => {
-  const curtain = document.getElementById('christmasCurtain');
-  const openButton = document.getElementById('openCurtain');
-  if (!curtain || !openButton) return;
-
-  openButton.addEventListener('click', () => {
-    if (curtain.classList.contains('opening')) return;
-    openButton.disabled = true;
-    curtain.classList.add('opening');
-    window.setTimeout(() => {
-      curtain.classList.add('closed');
-      curtain.setAttribute('aria-hidden', 'true');
-    }, 2050);
-  });
-})();
-
 </script>
 </body>
 </html>
